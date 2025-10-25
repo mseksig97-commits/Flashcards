@@ -1,0 +1,11 @@
+{
+  "name": "flashcards-root",
+  "private": true,
+  "workspaces": [],
+  "scripts": {
+    "dev": "npm --prefix Flashcards_Pro run dev",
+    "build": "npm --prefix Flashcards_Pro run build",
+    "preview": "npm --prefix Flashcards_Pro run preview",
+    "test": "npm --prefix Flashcards_Pro test"
+  }
+}
